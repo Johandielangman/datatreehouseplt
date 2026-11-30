@@ -291,7 +291,7 @@ wheels = [
 
 [[package]]
 name = "datatreehouseplt"
-version = "0.1.1"
+version = "0.1.2"
 source = { editable = "." }
 dependencies = [
     { name = "matplotlib", version = "3.10.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
