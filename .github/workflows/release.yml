@@ -89,8 +89,6 @@ jobs:
     uses: ./.github/workflows/ci.yml
     permissions:
       contents: read
-    secrets:
-      CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
   tag:
     name: Tag v${{ needs.prepare.outputs.version }}
