@@ -1,0 +1,23 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: c13c340
+_src_path: gh:/johandielangman/ppt
+contact_email: johan@datatreehouse.org
+github_username: johandielangman
+package_name: datatreehouseplt
+project_author: Johandielangman
+project_description: Matplotlib Theme for datatreehouse.org
+project_name: datatreehouseplt
+project_python_version: '3.14'
+project_slug: datatreehouseplt
+python_versions:
+- '3.9'
+- '3.10'
+- '3.11'
+- '3.12'
+- '3.13'
+- '3.14'
+- '3.15'
+supported_operating_systems:
+- Windows
+- macOS
+- Linux

@@ -1,0 +1,112 @@
+# Catppuccin Latte chrome + Paul Tol Bright data colours — matplotlib style (light theme)
+# Usage: plt.style.use("catppuccin_latte_tol.mplstyle")
+#
+# Palette reference (Latte)
+#   base     #eff1f5   mantle   #e6e9ef   crust    #dce0e8   (stock Latte)
+#   page background here is a custom warm off-white #fbfaf8 — swap in #ffffff or #eff1f5 if you prefer
+#   surface0 #ccd0da   surface1 #bcc0cc   surface2 #acb0be
+#   overlay0 #9ca0b0   overlay1 #8c8fa1   overlay2 #7c7f93
+#   subtext0 #6c6f85   subtext1 #5c5f77   text     #4c4f69
+#   blue #1e66f5  mauve #8839ef  green #40a02b  peach #fe640b
+#   red #d20f39   teal #179299   yellow #df8e1d pink #ea76cb
+#   sky #04a5e5   lavender #7287fd  flamingo #dd7878  maroon #e64553
+
+# ---- Colour cycle ----
+# Paul Tol 'Bright' (CVD-safe), reordered for a LIGHT background: the strong colours (blue, red, purple, green)
+# come first; cyan, yellow and grey are only ~1.6-1.7:1 against the base, so they come last — use them for
+# filled areas / bars, not thin lines. Confusable pairs (blue/purple, green/red, blue/green) aren't adjacent.
+# Order: orange (custom #F36441, replaces Tol's red), blue, purple, green, cyan, yellow, grey
+# Note: orange vs green is the weakest pair under protanopia (dE ~8), so they sit far apart in the cycle.
+axes.prop_cycle: cycler('color', ['F36441', '4477AA', 'AA3377', '228833', '66CCEE', 'CCBB44', 'BBBBBB'])
+# Optional redundancy for B/W print or maximum safety — replace the line above with:
+# axes.prop_cycle: cycler('color', ['F36441','4477AA','AA3377','228833','66CCEE','CCBB44','BBBBBB']) + cycler('linestyle', ['-','--','-.',':','-','--','-.'])
+
+# ---- Figure ----
+figure.facecolor:     fbfaf8
+figure.edgecolor:     fbfaf8
+figure.figsize:       8, 5
+figure.dpi:           120
+figure.titlesize:     large
+figure.titleweight:   bold
+# Small padding between the axes and the figure edge
+figure.subplot.left:   0.10
+figure.subplot.right:  0.95
+figure.subplot.bottom: 0.11
+figure.subplot.top:    0.90
+
+# ---- Axes ----
+axes.facecolor:       fbfaf8
+axes.edgecolor:       acb0be
+axes.labelcolor:      5c5f77
+axes.titlecolor:      4c4f69
+axes.titlesize:       large
+axes.titleweight:     bold
+axes.titlelocation:   left
+axes.titlepad:        12
+axes.labelsize:       medium
+axes.labelpad:        6
+axes.linewidth:       1.0
+axes.spines.top:      False
+axes.spines.right:    False
+axes.axisbelow:       True
+axes.grid:            True
+axes.grid.which:      major
+# Small breathing room around the data
+axes.xmargin:         0.05
+axes.ymargin:         0.08
+
+# ---- Grid ----
+grid.color:           ccd0da
+grid.linestyle:       -
+grid.linewidth:       0.8
+grid.alpha:           1.0
+
+# ---- Ticks ----
+xtick.color:          6c6f85
+ytick.color:          6c6f85
+xtick.labelcolor:     6c6f85
+ytick.labelcolor:     6c6f85
+xtick.direction:      out
+ytick.direction:      out
+xtick.major.size:     4
+ytick.major.size:     4
+xtick.minor.size:     2
+ytick.minor.size:     2
+xtick.major.width:    1.0
+ytick.major.width:    1.0
+
+# ---- Lines & markers ----
+lines.linewidth:      2.2
+lines.markersize:     7
+lines.solid_capstyle: round
+patch.linewidth:      0
+patch.edgecolor:      fbfaf8
+
+# ---- Text ----
+text.color:           4c4f69
+font.size:            11
+
+# ---- Legend ----
+legend.frameon:       True
+legend.facecolor:     eff1f5
+legend.edgecolor:     ccd0da
+legend.labelcolor:    4c4f69
+legend.framealpha:    0.95
+legend.fancybox:      True
+legend.borderpad:     0.6
+
+# ---- Colormap ----
+image.cmap:           viridis   # CVD-safe; cividis is safer still
+
+# ---- Boxplot ----
+boxplot.boxprops.color:      4c4f69
+boxplot.whiskerprops.color:  8c8fa1
+boxplot.capprops.color:      8c8fa1
+boxplot.medianprops.color:   df8e1d
+boxplot.flierprops.markeredgecolor: 8c8fa1
+
+# ---- Saving ----
+savefig.facecolor:    fbfaf8
+savefig.edgecolor:    fbfaf8
+savefig.dpi:          200
+savefig.bbox:         tight
