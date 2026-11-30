@@ -9,9 +9,9 @@ Matplotlib Theme for datatreehouse.org
 
 ## Styles
 
-![Dark theme collage](docs/static/images/collage-dark.png)
+![Dark theme collage](https://raw.githubusercontent.com/Johandielangman/datatreehouseplt/refs/heads/main/docs/static/images/collage-dark.png)
 
-![Light theme collage](docs/static/images/collage-light.png)
+![Light theme collage](https://raw.githubusercontent.com/Johandielangman/datatreehouseplt/refs/heads/main/docs/static/images/collage-light.png)
 
 ## Installation
 
