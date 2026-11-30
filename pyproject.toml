@@ -58,6 +58,8 @@ python = ".venv"
 line-length = 120
 indent-width = 4
 target-version = "py39"
+# Markdown contains pymdownx.snippets markers (--8<--) that are not Python.
+exclude = ["docs"]
 
 [tool.ruff.lint]
 select = [
