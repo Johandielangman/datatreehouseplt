@@ -28,11 +28,10 @@ figure.figsize:       8, 5
 figure.dpi:           120
 figure.titlesize:     large
 figure.titleweight:   bold
-# Small padding between the axes and the figure edge
-figure.subplot.left:   0.10
-figure.subplot.right:  0.95
-figure.subplot.bottom: 0.11
-figure.subplot.top:    0.90
+# Let matplotlib pad consistently around titles/labels/legends
+figure.constrained_layout.use: True
+figure.constrained_layout.w_pad: 0.08
+figure.constrained_layout.h_pad: 0.08
 
 # ---- Axes ----
 axes.facecolor:       fbfaf8

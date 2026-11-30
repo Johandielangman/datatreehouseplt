@@ -31,7 +31,7 @@ dependencies = ["matplotlib>=3.10.9"]
 
 [dependency-groups]
 lint = ["ty", "ruff"]
-test = ["pytest", "pytest-pretty", "dirty-equals"]
+test = ["pytest", "pytest-order", "pytest-pretty", "dirty-equals"]
 docs = ["zensical", "catppuccin-zensical", "mike", "mkdocstrings[python]"]
 release = ["git-cliff>=2.14.2"]
 dev = [
@@ -104,25 +104,6 @@ addopts = [
 minversion = "9.0"
 testpaths = ["tests"]
 markers = ["integration: marks tests that are integration tests"]
-
-[tool.coverage.run]
-source_pkgs = ["datatreehouseplt"]
-branch = true
-
-[tool.coverage.report]
-exclude_lines = [
-    "pragma: no cover",
-    "def __repr__",
-    "if self.debug:",
-    "if settings.DEBUG",
-    "raise AssertionError",
-    "raise NotImplementedError",
-    "if 0:",
-    "if __name__ == .__main__.:",
-    "class .*\\bProtocol\\):",
-    "@(abc\\.)?abstractmethod",
-]
-show_missing = true
 
 [tool.uv.sources]
 # Zensical-compatible fork of mike (versioned docs); pinned to a commit via uv.lock

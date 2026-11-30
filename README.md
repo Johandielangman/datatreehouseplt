@@ -7,11 +7,24 @@
 
 Matplotlib Theme for datatreehouse.org
 
+## Styles
+
+![Dark theme collage](docs/static/images/collage-dark.png)
+
+![Light theme collage](docs/static/images/collage-light.png)
+
 ## Installation
 
 ```console
+uv add datatreehouseplt
+# or
 pip install datatreehouseplt
 ```
+
+Matplotlib discovers `plt.style.use("datatreehouseplt.dark")` by looking for
+`.mplstyle` files inside the installed package, so it does need to be in
+your environment. Bleeding edge? Install straight from GitHub instead:
+`uv add git+https://github.com/johandielangman/datatreehouseplt`.
 
 ## License
 
